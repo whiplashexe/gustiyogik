@@ -1,0 +1,35 @@
+:root {
+  --colors: #111111;
+  --color2: #E0F21B;
+  --color3: #fff;
+  --textgradient: #ffeb3b, #ff9800, #f44336;
+  --primtext: "Montserrat", sans-serif;
+  --subtext: "Montserrat", sans-serif;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--primtext);
+  background-size: cover;
+  background-color: var(--colors);
+}
+
+.container-global {
+  padding: 0 7%;
+}
+
+.pill {
+  background-color: var(--color2);
+  font-family: var(--subtext);
+  font-weight: bold;
+  font-size: 14px;
+  padding: 8px 20px;
+  border-radius: 999em;
+}
+
+/*# sourceMappingURL=index.css.map */

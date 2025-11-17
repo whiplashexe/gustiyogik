@@ -1,0 +1,128 @@
+#brands .brands-container {
+  padding-block: 3rem;
+  border-block: 1px solid color-mix(in srgb, var(--color3) 5%, transparent);
+}
+@media (min-width: 768px) {
+  #brands .brands-container {
+    padding-block: 0;
+  }
+}
+#brands .brands-container .content {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: stretch;
+  flex-wrap: nowrap;
+  gap: 1rem;
+}
+@media (min-width: 768px) {
+  #brands .brands-container .content {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: nowrap;
+    gap: 1rem;
+  }
+}
+#brands .brands-container .content .header {
+  padding-block: 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 1rem;
+}
+@media (min-width: 768px) {
+  #brands .brands-container .content .header {
+    padding-block: 6rem;
+    padding-right: 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    flex-wrap: nowrap;
+    gap: 1.4rem;
+    border-right: 1px solid color-mix(in srgb, var(--color3) 5%, transparent);
+    width: 50%;
+  }
+}
+#brands .brands-container .content .header .title {
+  font-size: 24px;
+  color: var(--color3);
+  text-align: center;
+}
+@media (min-width: 768px) {
+  #brands .brands-container .content .header .title {
+    text-align: left;
+  }
+}
+#brands .brands-container .content .header .description {
+  font-size: 16px;
+  color: color-mix(in srgb, var(--color3) 50%, transparent);
+  text-align: center;
+  line-height: 1.7;
+}
+@media (min-width: 768px) {
+  #brands .brands-container .content .header .description {
+    text-align: left;
+  }
+}
+#brands .brands-container .content .card-wrapper {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 0;
+}
+@media (min-width: 768px) {
+  #brands .brands-container .content .card-wrapper {
+    width: 50%;
+  }
+}
+#brands .brands-container .content .card-wrapper .avji-logo {
+  width: 50%;
+}
+#brands .brands-container .content .card-wrapper .gradient {
+  position: absolute;
+  z-index: 2;
+  height: 100%;
+  width: 30%;
+  top: 0;
+  background-color: red;
+}
+#brands .brands-container .content .card-wrapper .gradient.gradient-left {
+  left: -5px;
+  background: var(--colors);
+  background: linear-gradient(90deg, var(--colors) 0%, rgba(0, 0, 0, 0) 100%);
+}
+#brands .brands-container .content .card-wrapper .gradient.gradient-right {
+  right: -5px;
+  background: var(--colors);
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, var(--colors) 100%);
+}
+#brands .brands-container .content .card-wrapper .card-slick {
+  width: 100%;
+}
+#brands .brands-container .content .card-wrapper .card-slick .img-wrapper {
+  z-index: 1;
+  height: 100px;
+}
+#brands .brands-container .content .card-wrapper .card-slick .img-wrapper img {
+  height: 100%;
+  filter: brightness(0) saturate(100%) invert(78%) sepia(99%) saturate(0%) hue-rotate(92deg) brightness(108%) contrast(100%);
+}
+
+#brands .slick-slide {
+  margin: 0 10px;
+}
+
+#brands .slick-list {
+  margin: 0 -10px;
+}
+
+/*# sourceMappingURL=brands.css.map */

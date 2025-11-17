@@ -1,0 +1,21 @@
+.cta-btn {
+  background-color: var(--color2);
+  text-decoration: none;
+  color: var(--colors);
+  font-weight: bold;
+  padding: 10px 22px;
+}
+@media (min-width: 768px) {
+  .cta-btn {
+    padding: 14px 28px;
+  }
+}
+.cta-btn {
+  border-radius: 999em;
+  transition: all ease-in-out 0.3s;
+}
+.cta-btn:hover {
+  transform: scale(0.98);
+}
+
+/*# sourceMappingURL=cta-btn.css.map */

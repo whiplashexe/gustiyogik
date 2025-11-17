@@ -1,0 +1,83 @@
+@use 'lib/mixin' as m
+@use 'lib/var' as v
+
+#tools
+    .tools-container
+        padding-block: 3rem
+        @include m.respond(md)
+            padding-block: 6rem
+
+        .content
+            @include m.flex($dir: column, $justify: start, $items: stretch, $gap: 1rem)
+            @include m.respond(md)
+                @include m.flex($dir: row-reverse, $justify: center, $items: center, $gap: 2rem)
+
+            .header
+                @include m.flex($dir: column, $gap: 1rem)
+                @include m.respond(md)
+                    @include m.flex($dir: column, $items: end, $gap: 1.4rem)
+                    width: 40%
+
+
+                .title
+                    font-size: 24px
+                    color: var(--color3)
+                    text-align: center
+                    @include m.respond(md)
+                        text-align: right
+
+                .description
+                    font-size: 16px
+                    color: color-mix(in srgb, var(--color3) 50%, transparent)
+                    text-align: center
+                    line-height: 1.7
+                    @include m.respond(md)
+                        text-align: right
+
+            .card-wrapper
+                display: grid
+                grid-template-columns: repeat(1, 1fr)
+                @include m.respond(md)
+                    grid-template-columns: repeat(3, 1fr)
+                    width: 60%
+
+                .tool-card
+                    padding: 2rem
+                    @include m.flex($dir: column, $gap: 2rem)
+                    &:hover
+                        .image
+                            filter: grayscale(0)
+
+                    &:nth-child(8n+1), &:nth-child(8n+2), &:nth-child(8n+3), &:nth-child(8n+4)
+                        border-bottom: 1px solid color-mix(in srgb, var(--color3) 5%, transparent)
+
+                    &:last-child
+                        border-bottom: none
+
+                    @include m.respond(md)
+                        &:nth-child(2n + 1)
+                            border-right: none
+                        &:nth-child(8n+1), &:nth-child(8n+2), &:nth-child(8n+3), &:nth-child(8n+4)
+                            border-bottom: none
+                        &:nth-child(3n + 1), &:nth-child(3n + 2)
+                            border-right: 1px solid color-mix(in srgb, var(--color3) 5%, transparent)
+
+                    .image
+                        width: 30%
+                        filter: grayscale(1)
+                        @include m.transition(.3s)
+                        @include m.respond(md)
+                            width: 30%
+
+                    .title
+                        font-size: 14px
+                        text-align: center
+                        font-weight: 400
+                        line-height: 1.6
+                        color: var(--color3)
+
+
+                        
+
+
+

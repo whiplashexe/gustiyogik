@@ -1,0 +1,79 @@
+@use 'lib/mixin' as m
+@use 'lib/var' as v
+
+#portfolio
+    padding-block: 3rem
+    width: 100%
+    @include m.respond(md)
+        padding-block: 6rem
+
+    .portfolio-container
+        .content
+            @include m.flex($dir: column, $gap: 3rem, $items: stretch, $justify: start)
+            .header
+                @include m.flex($dir: column, $gap: 1rem)
+
+                .title
+                    font-size: 24px
+                    color: var(--color3)
+                    text-align: center
+                    @include m.respond(md)
+                        text-align: right
+
+                .description
+                    font-size: 16px
+                    color: color-mix(in srgb, var(--color3) 50%, transparent)
+                    text-align: center
+                    line-height: 1.7
+                    @include m.respond(md)
+                        text-align: right
+
+            .card-wrapper
+                display: grid
+                grid-template-columns: repeat(2, 1fr)
+                gap: clamp(.6rem, 2vw, 1rem)
+                @include m.respond(md)
+                    grid-template-columns: repeat(3, 1fr)
+
+                .port-card
+                    border: 1px solid color-mix(in srgb, var(--color3) 5%, transparent)
+                    @include m.flex($dir: column, $justify: start, $items: stretch)
+
+                    .image
+                        width: 100%
+                        aspect-ratio: 16/12
+
+                    .description-wrapper
+                        @include m.flex($dir: column, $justify: start, $items: center, $gap: .6rem)
+                        padding: clamp(1rem, 2vw, 2rem)
+                        @include m.respond(md)
+                            @include m.flex($dir: column, $justify: start, $items: start, $gap: .6rem)
+
+                        .pill
+                            font-size: 11px
+                            padding: 6px 14px
+                        
+                        .title
+                            color: var(--color3)
+                            font-size: 16px
+                            margin-top: .8rem
+                            text-align: center
+                            @include m.respond(md)
+                                text-align: start 
+                            font-weight: bold
+
+                        .description
+                            font-size: 14px
+                            color: color-mix(in srgb, var(--color3) 50%, transparent)
+                            text-align: center
+                            @include m.respond(md)
+                                text-align: start 
+                            line-height: 1.7
+
+            .footer
+                @include m.flex($justify: center)
+                @include m.respond(md)
+                    @include m.flex($justify: end)
+
+                
+

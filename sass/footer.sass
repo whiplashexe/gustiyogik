@@ -1,0 +1,68 @@
+@use 'lib/mixin' as m
+@use 'lib/var' as v
+
+#footer
+    .footer-container
+        .content
+            @include m.flex($dir: column, $items: stretch, $justify: start)
+            .logo-wrapper
+                padding-block: 3rem
+                padding-right: 0
+                @include m.flex($dir: column, $justify: start, $items: stretch, $gap: 2rem)
+                .logo
+                    @include m.flex($dir: row, $justify: start, $items: center)
+                    img
+                        width: 40%
+
+                .description
+                    color: color-mix(in srgb, var(--color3) 50%, transparent)
+                    font-size: 14px
+                    line-height: 1.9
+                
+            .info-wrapper
+                padding-block: 3rem
+                padding-left: 0
+                @include m.flex($dir: column, $justify: start, $items: start, $gap: 2rem)
+
+                .section
+                    @include m.flex($dir: column, $justify: start, $items: start, $gap: 1rem)
+
+                    .title
+                        color: var(--color2)
+
+                    .item-wrapper.links
+                        @include m.flex($dir: column, $justify: start, $items: start, $gap: .8rem)
+
+                        .item
+                            color: var(--color3)
+                            text-decoration: none
+                            font-size: 14px
+
+
+            @include m.respond(md)
+                @include m.flex($dir: row, $items: center, $justify: center)
+                .logo-wrapper
+                    padding-block: 6rem
+                    width: 50%
+                    padding-right: 6rem
+                    border-right: 1px solid color-mix(in srgb, var(--color3) 5%, transparent)
+                .info-wrapper
+                    padding-block: 6rem
+                    width: 50%
+                    padding-left: 6rem
+                    @include m.flex($dir: row, $justify: space-evenly, $items: start, $gap: 3rem)
+            
+
+    .copyright
+        @include m.flex($dir: row, $items: center, $justify: center)
+        border-top: 1px solid color-mix(in srgb, var(--color3) 5%, transparent)
+        padding: 1rem
+
+        .text
+            color: var(--color3)
+            text-align: center
+            line-height: 1.6
+            font-size: 14px
+        
+
+            

@@ -1,0 +1,262 @@
+#services.services-desktop {
+  display: none;
+}
+@media (min-width: 768px) {
+  #services.services-desktop {
+    display: flex;
+  }
+}
+#services.services-desktop .services-container {
+  padding-block: 3rem;
+}
+@media (min-width: 768px) {
+  #services.services-desktop .services-container {
+    padding-block: 6rem;
+  }
+}
+#services.services-desktop .services-container .content .header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 1rem;
+}
+#services.services-desktop .services-container .content .header .title {
+  font-size: 24px;
+  color: var(--color3);
+  text-align: center;
+}
+@media (min-width: 768px) {
+  #services.services-desktop .services-container .content .header .title {
+    text-align: right;
+  }
+}
+#services.services-desktop .services-container .content .header .description {
+  font-size: 16px;
+  color: color-mix(in srgb, var(--color3) 50%, transparent);
+  text-align: center;
+  line-height: 1.7;
+}
+@media (min-width: 768px) {
+  #services.services-desktop .services-container .content .header .description {
+    text-align: right;
+  }
+}
+#services.services-desktop .services-container .content .sticky-section {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 80px;
+  align-items: start;
+}
+#services.services-desktop .services-container .content .sticky-section .content-column {
+  display: flex;
+  flex-direction: column;
+  gap: 100vh;
+  padding-top: 20vh;
+  padding-bottom: 80vh;
+}
+#services.services-desktop .services-container .content .sticky-section .content-column .content-block {
+  border-block: 1px solid color-mix(in srgb, var(--color3) 5%, transparent);
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  flex-wrap: nowrap;
+  gap: 1.2rem;
+}
+#services.services-desktop .services-container .content .sticky-section .content-column .content-block .logo-icon-wrapper {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 0;
+  padding: 1rem;
+  border: 1px solid color-mix(in srgb, var(--color3) 5%, transparent);
+  margin-bottom: 0.8rem;
+  border-radius: 20px;
+}
+#services.services-desktop .services-container .content .sticky-section .content-column .content-block .logo-icon-wrapper .image {
+  width: 80px;
+  filter: brightness(0) saturate(100%) invert(85%) sepia(99%) saturate(492%) hue-rotate(6deg) brightness(97%) contrast(96%);
+}
+#services.services-desktop .services-container .content .sticky-section .content-column .content-block .logo-icon-wrapper .icon {
+  color: var(--color2);
+  font-size: 3rem;
+}
+#services.services-desktop .services-container .content .sticky-section .content-column .content-block .title {
+  font-size: 22px;
+  color: var(--color3);
+}
+#services.services-desktop .services-container .content .sticky-section .content-column .content-block .description {
+  font-size: 16px;
+  line-height: 1.8;
+  color: color-mix(in srgb, var(--color3) 50%, transparent);
+}
+#services.services-desktop .services-container .content .sticky-section .image-column {
+  position: sticky;
+  top: 120px;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#services.services-desktop .services-container .content .sticky-section .image-column .image-wrapper {
+  width: 70%;
+  height: 70%;
+  position: relative;
+}
+#services.services-desktop .services-container .content .sticky-section .image-column .image-wrapper::after {
+  content: "";
+  z-index: 2;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border: 1px solid color-mix(in srgb, var(--color3) 5%, transparent);
+  left: 40px;
+  top: 40px;
+}
+#services.services-desktop .services-container .content .sticky-section .image-column .image-wrapper .sticky-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+#services.services-mobile {
+  width: 100%;
+  border-block: 1px solid color-mix(in srgb, var(--color3) 5%, transparent);
+}
+@media (min-width: 768px) {
+  #services.services-mobile {
+    display: none;
+  }
+}
+#services.services-mobile .services-container .content {
+  width: 100%;
+  padding-block: 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: stretch;
+  flex-wrap: nowrap;
+  gap: 2rem;
+}
+@media (min-width: 768px) {
+  #services.services-mobile .services-container .content {
+    padding-block: 0;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 3rem;
+  }
+}
+#services.services-mobile .services-container .content .card-wrapper {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, auto);
+}
+@media (min-width: 768px) {
+  #services.services-mobile .services-container .content .card-wrapper {
+    width: 50%;
+  }
+}
+#services.services-mobile .services-container .content .card-wrapper .service-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 1rem;
+  padding: 4rem 1rem;
+  border-right: 1px solid color-mix(in srgb, var(--color3) 5%, transparent);
+}
+#services.services-mobile .services-container .content .card-wrapper .service-card:nth-child(4n+1), #services.services-mobile .services-container .content .card-wrapper .service-card:nth-child(4n+2) {
+  border-block: 1px solid color-mix(in srgb, var(--color3) 5%, transparent);
+}
+@media (min-width: 768px) {
+  #services.services-mobile .services-container .content .card-wrapper .service-card:nth-child(4n+1), #services.services-mobile .services-container .content .card-wrapper .service-card:nth-child(4n+2) {
+    border-top: none;
+  }
+}
+#services.services-mobile .services-container .content .card-wrapper .service-card:nth-child(4n+3), #services.services-mobile .services-container .content .card-wrapper .service-card:nth-child(4n+4) {
+  border-bottom: 1px solid color-mix(in srgb, var(--color3) 5%, transparent);
+}
+@media (min-width: 768px) {
+  #services.services-mobile .services-container .content .card-wrapper .service-card:nth-child(4n+3), #services.services-mobile .services-container .content .card-wrapper .service-card:nth-child(4n+4) {
+    border-bottom: none;
+  }
+}
+#services.services-mobile .services-container .content .card-wrapper .service-card:nth-child(odd) {
+  border-left: 1px solid color-mix(in srgb, var(--color3) 5%, transparent);
+}
+#services.services-mobile .services-container .content .card-wrapper .service-card .image {
+  width: 20%;
+  filter: brightness(0) saturate(100%) invert(85%) sepia(99%) saturate(492%) hue-rotate(6deg) brightness(97%) contrast(96%);
+  margin-bottom: 1rem;
+}
+#services.services-mobile .services-container .content .card-wrapper .service-card .icon {
+  color: var(--color2);
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+#services.services-mobile .services-container .content .card-wrapper .service-card .title {
+  color: var(--color3);
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+}
+#services.services-mobile .services-container .content .card-wrapper .service-card .description {
+  font-size: 14px;
+  color: color-mix(in srgb, var(--color3) 50%, transparent);
+  text-align: center;
+  line-height: 1.7;
+}
+#services.services-mobile .services-container .content .header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 1rem;
+}
+@media (min-width: 768px) {
+  #services.services-mobile .services-container .content .header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: end;
+    flex-wrap: nowrap;
+    gap: 1.4rem;
+    width: 50%;
+  }
+}
+#services.services-mobile .services-container .content .header .title {
+  font-size: 24px;
+  color: var(--color3);
+  text-align: center;
+}
+@media (min-width: 768px) {
+  #services.services-mobile .services-container .content .header .title {
+    text-align: right;
+  }
+}
+#services.services-mobile .services-container .content .header .description {
+  font-size: 16px;
+  color: color-mix(in srgb, var(--color3) 50%, transparent);
+  text-align: center;
+  line-height: 1.7;
+}
+@media (min-width: 768px) {
+  #services.services-mobile .services-container .content .header .description {
+    text-align: right;
+  }
+}
+
+/*# sourceMappingURL=services.css.map */

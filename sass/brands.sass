@@ -1,0 +1,87 @@
+@use 'lib/mixin' as m
+@use 'lib/var' as v
+
+#brands
+    .brands-container
+        padding-block: 3rem
+        border-block: 1px solid color-mix(in srgb, var(--color3) 5%, transparent)
+        @include m.respond(md)
+            padding-block: 0
+        .content
+            @include m.flex($dir: column, $items: stretch, $justify: start, $gap: 1rem)
+            @include m.respond(md)
+                @include m.flex($dir: row, $gap: 1rem, $items: stretch)
+
+            .header
+                padding-block: 3rem
+                @include m.flex($dir: column, $gap: 1rem)
+                @include m.respond(md)
+                    padding-block: 6rem
+                    padding-right: 3rem
+                    @include m.flex($dir: column, $items: start, $gap: 1.4rem)
+                    border-right: 1px solid color-mix(in srgb, var(--color3) 5%, transparent)
+                    width: 50%
+
+                .title
+                    font-size: 24px
+                    color: var(--color3)
+                    text-align: center
+                    @include m.respond(md)
+                        text-align: left 
+
+                .description
+                    font-size: 16px
+                    color: color-mix(in srgb, var(--color3) 50%, transparent)
+                    text-align: center
+                    line-height: 1.7
+                    @include m.respond(md)
+                        text-align: left
+    
+            .card-wrapper
+                position: relative
+                overflow: hidden
+                @include m.flex()
+                @include m.respond(md)
+                    width: 50%
+
+                .avji-logo
+                    width: 50%
+
+            
+
+                .gradient
+                    position: absolute
+                    z-index: 2
+                    height: 100%
+                    width: 30%
+                    top: 0
+                    background-color: red
+
+                .gradient.gradient-left 
+                    left: -5px
+                    background: var(--colors)
+                    background: linear-gradient(90deg, var(--colors) 0%, rgba(0, 0, 0, 0) 100%)
+                
+                .gradient.gradient-right
+                    right: -5px
+                    background: var(--colors)
+                    background: linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, var(--colors) 100%)
+
+
+                .card-slick
+                    width: 100%
+                
+
+                    .img-wrapper
+                        z-index: 1
+                        height: 100px
+
+                        img
+                            height: 100%
+                            filter: brightness(0) saturate(100%) invert(78%) sepia(99%) saturate(0%) hue-rotate(92deg) brightness(108%) contrast(100%)
+
+#brands .slick-slide
+    margin: 0 10px
+
+#brands .slick-list 
+    margin: 0 -10px

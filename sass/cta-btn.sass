@@ -1,0 +1,16 @@
+@use 'lib/mixin' as m
+
+.cta-btn
+    background-color: var(--color2)
+    text-decoration: none
+    color: var(--colors)
+    font-weight: bold
+    padding: 10px 22px
+    @include m.respond(md)
+        padding: 14px 28px
+    border-radius: 999em
+    @include m.transition()
+
+    &:hover
+        transform: scale(.98)
+

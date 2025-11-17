@@ -1,0 +1,81 @@
+    .language-selector {
+        position: fixed;
+        bottom: 20px;
+        left: 20px;
+        z-index: 1000;
+    }
+
+    .language-btn {
+        background: var(--colors);
+        color: white;
+        border: none;
+        padding: 12px 20px;
+        border-radius: 25px;
+        cursor: pointer;
+        font-size: 14px;
+        font-weight: 500;
+        border: 1px solid color-mix(in srgb, var(--color3) 5%, transparent);
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        transition: background 0.3s;
+    }
+
+    .language-btn:hover {
+        background: var(--color2);
+        color: var(--colors);
+    }
+
+    .language-btn::before {
+        content: "🌐";
+        font-size: 18px;
+    }
+
+    .language-dropdown {
+        position: absolute;
+        bottom: 60px;
+        left: 0;
+        background: var(--colors);
+        border-radius: 8px;
+        border: 1px solid color-mix(in srgb, var(--color3) 5%, transparent);
+        display: none;
+        min-width: 180px;
+        overflow: hidden;
+    }
+
+    .language-dropdown.show {
+        display: block;
+    }
+
+    .language-option {
+        padding: 12px 16px;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        color: var(--color3);
+        gap: 10px;
+        transition: background 0.2s;
+        font-size: 14px;
+    }
+
+    .language-option:hover {
+        background: color-mix(in srgb, var(--colors) 100%, white 2%);
+    }
+
+    .language-option.active {
+        background: color-mix(in srgb, var(--colors) 100%, white 2%);
+        color: var(--color3);
+        font-weight: 500;
+    }
+
+    .language-option .flag {
+        font-size: 20px;
+    }
+
+    .goog-te-banner-frame {
+        display: none !important;
+    }
+
+    #google_translate_element {
+        display: none;
+    }

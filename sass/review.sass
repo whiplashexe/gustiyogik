@@ -1,0 +1,80 @@
+@use 'lib/mixin' as m
+@use 'lib/var' as v
+
+#review
+    .review-container
+        padding-block: 3rem
+        @include m.respond(md)
+            padding-block: 6rem
+        .content
+            overflow: hidden
+            .card-wrapper
+                position: relative
+                @include m.flex()
+
+                .gradient
+                    position: absolute
+                    z-index: 2
+                    height: 100%
+                    width: 40%
+                    top: 0
+
+                .gradient.gradient-left 
+                    left: -5px
+                    background: var(--colors)
+                    background: linear-gradient(90deg, var(--colors) 0%, rgba(0, 0, 0, 0) 100%)
+                
+                .gradient.gradient-right
+                    right: -5px
+                    background: var(--colors)
+                    background: linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, var(--colors) 100%)
+
+                .card-slick-wrapper
+                    z-index: 1
+                    @include m.flex($dir: column, $gap: 2rem)
+
+                    .card-slick
+                        width: 100%
+
+                        .rev-card
+                            width: 400px
+                            color: white
+                            border: 1px solid color-mix(in srgb, var(--color3) 5%, transparent)
+                            padding: 2rem
+                            @include m.flex($dir: column, $justify: start, $items: stretch, $gap: 2rem)
+
+                            .message
+                                font-style: italic
+                                font-size: 14px
+                                line-height: 1.8
+                                color: color-mix(in srgb, var(--color3) 70%, transparent)
+
+                            .user-wrapper
+                                @include m.flex($justify: center, $items: stretch, $gap: .8rem)
+
+                                .profile-img
+                                    width: 50px
+                                    height: 50px
+                                    border-radius: 999em
+                                    background-color: color-mix(in srgb, var(--colors) 50%, var(--color3) 10%)
+
+                                .name-role
+                                    flex: 1
+                                    @include m.flex($justify: center, $items: start, $dir: column, $gap: .4rem)
+
+                                    .name
+                                        margin: 0
+                                        font-size: 14px
+
+                                    .role
+                                        margin: 0
+                                        font-size: 12px
+                                        color: color-mix(in srgb, var(--color3) 50%, transparent)
+
+
+
+#review .slick-slide
+    margin: 0 10px
+
+#review .slick-list 
+    margin: 0 -10px

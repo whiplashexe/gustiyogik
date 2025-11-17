@@ -1,0 +1,52 @@
+{
+  "icon": {
+    "type": "emoji",
+    "emoji": "🔴" 
+  },
+  "parent": { "database_id": "outcome_db_id" },
+  "properties": {
+    "Name": {
+      "title": [
+        {
+          "text": { "content": "title" }
+        }
+      ]
+    },
+    "Types": {
+      "multi_select": [
+        { "name": "types" }
+      ]
+    },
+    "Where": {
+      "rich_text": [
+        {
+          "text": { "content": "where" }
+        }
+      ]
+    },
+    "Item Name": {
+      "rich_text": [
+        {
+          "text": { "content": "item name" }
+        }
+      ]
+    },
+    "Note": {
+      "rich_text": [
+        {
+          "text": { "content": "note" }
+        }
+      ]
+    },
+    "Amount": { "number":amount },
+    "Date": {
+      "date": { "start": "date" }
+    },
+    "Payment Method": {
+      "select": { "name": "payment method" }
+    },
+    "Recipt": {
+      "url": "recipt"
+    }
+  }
+}

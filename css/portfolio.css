@@ -1,0 +1,139 @@
+#portfolio {
+  padding-block: 3rem;
+  width: 100%;
+}
+@media (min-width: 768px) {
+  #portfolio {
+    padding-block: 6rem;
+  }
+}
+#portfolio .portfolio-container .content {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: stretch;
+  flex-wrap: nowrap;
+  gap: 3rem;
+}
+#portfolio .portfolio-container .content .header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 1rem;
+}
+#portfolio .portfolio-container .content .header .title {
+  font-size: 24px;
+  color: var(--color3);
+  text-align: center;
+}
+@media (min-width: 768px) {
+  #portfolio .portfolio-container .content .header .title {
+    text-align: right;
+  }
+}
+#portfolio .portfolio-container .content .header .description {
+  font-size: 16px;
+  color: color-mix(in srgb, var(--color3) 50%, transparent);
+  text-align: center;
+  line-height: 1.7;
+}
+@media (min-width: 768px) {
+  #portfolio .portfolio-container .content .header .description {
+    text-align: right;
+  }
+}
+#portfolio .portfolio-container .content .card-wrapper {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(0.6rem, 2vw, 1rem);
+}
+@media (min-width: 768px) {
+  #portfolio .portfolio-container .content .card-wrapper {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+#portfolio .portfolio-container .content .card-wrapper .port-card {
+  border: 1px solid color-mix(in srgb, var(--color3) 5%, transparent);
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: stretch;
+  flex-wrap: nowrap;
+  gap: 0;
+}
+#portfolio .portfolio-container .content .card-wrapper .port-card .image {
+  width: 100%;
+  aspect-ratio: 16/12;
+}
+#portfolio .portfolio-container .content .card-wrapper .port-card .description-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 0.6rem;
+  padding: clamp(1rem, 2vw, 2rem);
+}
+@media (min-width: 768px) {
+  #portfolio .portfolio-container .content .card-wrapper .port-card .description-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    flex-wrap: nowrap;
+    gap: 0.6rem;
+  }
+}
+#portfolio .portfolio-container .content .card-wrapper .port-card .description-wrapper .pill {
+  font-size: 11px;
+  padding: 6px 14px;
+}
+#portfolio .portfolio-container .content .card-wrapper .port-card .description-wrapper .title {
+  color: var(--color3);
+  font-size: 16px;
+  margin-top: 0.8rem;
+  text-align: center;
+}
+@media (min-width: 768px) {
+  #portfolio .portfolio-container .content .card-wrapper .port-card .description-wrapper .title {
+    text-align: start;
+  }
+}
+#portfolio .portfolio-container .content .card-wrapper .port-card .description-wrapper .title {
+  font-weight: bold;
+}
+#portfolio .portfolio-container .content .card-wrapper .port-card .description-wrapper .description {
+  font-size: 14px;
+  color: color-mix(in srgb, var(--color3) 50%, transparent);
+  text-align: center;
+}
+@media (min-width: 768px) {
+  #portfolio .portfolio-container .content .card-wrapper .port-card .description-wrapper .description {
+    text-align: start;
+  }
+}
+#portfolio .portfolio-container .content .card-wrapper .port-card .description-wrapper .description {
+  line-height: 1.7;
+}
+#portfolio .portfolio-container .content .footer {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 0;
+}
+@media (min-width: 768px) {
+  #portfolio .portfolio-container .content .footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 0;
+  }
+}
+
+/*# sourceMappingURL=portfolio.css.map */

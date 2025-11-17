@@ -1,0 +1,85 @@
+@use 'lib/mixin' as m
+@use 'lib/var' as v
+
+#services
+    width: 100%
+    border-block: 1px solid color-mix(in srgb, var(--color3) 5%, transparent)
+
+    .services-container
+        .content
+            width: 100%
+            padding-block: 3rem 
+            @include m.flex($dir: column, $items: stretch, $justify: start, $gap: 2rem)
+            @include m.respond(md)
+                padding-block: 0 
+                @include m.flex($dir: row-reverse, $gap: 3rem)
+
+
+            .card-wrapper 
+                display: grid
+                grid-template-columns: repeat(2, 1fr)
+                grid-template-rows: repeat(2, auto)
+                @include m.respond(md)
+                    width: 50%
+
+                .service-card
+                    @include m.flex($dir: column, $gap: 1rem)
+                    padding: 4rem 1rem
+                    border-right: 1px solid color-mix(in srgb, var(--color3) 5%, transparent)
+                    &:nth-child(4n+1), &:nth-child(4n+2)
+                        border-block: 1px solid color-mix(in srgb, var(--color3) 5%, transparent)
+                        @include m.respond(md)
+                            border-top: none
+                    &:nth-child(4n+3), &:nth-child(4n+4)
+                        border-bottom: 1px solid color-mix(in srgb, var(--color3) 5%, transparent)
+                        @include m.respond(md)
+                            border-bottom: none
+
+                    &:nth-child(odd)
+                        border-left: 1px solid color-mix(in srgb, var(--color3) 5%, transparent)
+
+                    .image
+                        width: 20%
+                        filter: brightness(0) saturate(100%) invert(85%) sepia(99%) saturate(492%) hue-rotate(6deg) brightness(97%) contrast(96%)
+                        margin-bottom: 1rem
+                        
+                    .icon
+                        color: var(--color2)
+                        font-size: 2rem
+                        margin-bottom: 1rem
+
+                    .title
+                        color: var(--color3)
+                        font-size: 16px
+                        font-weight: bold
+                        text-align: center
+
+                    .description
+                        font-size: 14px
+                        color: color-mix(in srgb, var(--color3) 50%, transparent)
+                        text-align: center
+                        line-height: 1.7
+
+            .header 
+                @include m.flex($dir: column, $gap: 1rem)
+                @include m.respond(md)
+                    @include m.flex($dir: column, $items: end, $gap: 1.4rem)
+                    width: 50%
+
+                .title
+                    font-size: 24px
+                    color: var(--color3)
+                    text-align: center
+                    @include m.respond(md)
+                        text-align: right
+
+                .description
+                    font-size: 16px
+                    color: color-mix(in srgb, var(--color3) 50%, transparent)
+                    text-align: center
+                    line-height: 1.7
+                    @include m.respond(md)
+                        text-align: right
+
+
+            

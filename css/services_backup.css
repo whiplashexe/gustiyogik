@@ -1,0 +1,128 @@
+#services {
+  width: 100%;
+  border-block: 1px solid color-mix(in srgb, var(--color3) 5%, transparent);
+}
+#services .services-container .content {
+  width: 100%;
+  padding-block: 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: stretch;
+  flex-wrap: nowrap;
+  gap: 2rem;
+}
+@media (min-width: 768px) {
+  #services .services-container .content {
+    padding-block: 0;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 3rem;
+  }
+}
+#services .services-container .content .card-wrapper {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, auto);
+}
+@media (min-width: 768px) {
+  #services .services-container .content .card-wrapper {
+    width: 50%;
+  }
+}
+#services .services-container .content .card-wrapper .service-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 1rem;
+  padding: 4rem 1rem;
+  border-right: 1px solid color-mix(in srgb, var(--color3) 5%, transparent);
+}
+#services .services-container .content .card-wrapper .service-card:nth-child(4n+1), #services .services-container .content .card-wrapper .service-card:nth-child(4n+2) {
+  border-block: 1px solid color-mix(in srgb, var(--color3) 5%, transparent);
+}
+@media (min-width: 768px) {
+  #services .services-container .content .card-wrapper .service-card:nth-child(4n+1), #services .services-container .content .card-wrapper .service-card:nth-child(4n+2) {
+    border-top: none;
+  }
+}
+#services .services-container .content .card-wrapper .service-card:nth-child(4n+3), #services .services-container .content .card-wrapper .service-card:nth-child(4n+4) {
+  border-bottom: 1px solid color-mix(in srgb, var(--color3) 5%, transparent);
+}
+@media (min-width: 768px) {
+  #services .services-container .content .card-wrapper .service-card:nth-child(4n+3), #services .services-container .content .card-wrapper .service-card:nth-child(4n+4) {
+    border-bottom: none;
+  }
+}
+#services .services-container .content .card-wrapper .service-card:nth-child(odd) {
+  border-left: 1px solid color-mix(in srgb, var(--color3) 5%, transparent);
+}
+#services .services-container .content .card-wrapper .service-card .image {
+  width: 20%;
+  filter: brightness(0) saturate(100%) invert(85%) sepia(99%) saturate(492%) hue-rotate(6deg) brightness(97%) contrast(96%);
+  margin-bottom: 1rem;
+}
+#services .services-container .content .card-wrapper .service-card .icon {
+  color: var(--color2);
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+#services .services-container .content .card-wrapper .service-card .title {
+  color: var(--color3);
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+}
+#services .services-container .content .card-wrapper .service-card .description {
+  font-size: 14px;
+  color: color-mix(in srgb, var(--color3) 50%, transparent);
+  text-align: center;
+  line-height: 1.7;
+}
+#services .services-container .content .header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 1rem;
+}
+@media (min-width: 768px) {
+  #services .services-container .content .header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: end;
+    flex-wrap: nowrap;
+    gap: 1.4rem;
+    width: 50%;
+  }
+}
+#services .services-container .content .header .title {
+  font-size: 24px;
+  color: var(--color3);
+  text-align: center;
+}
+@media (min-width: 768px) {
+  #services .services-container .content .header .title {
+    text-align: right;
+  }
+}
+#services .services-container .content .header .description {
+  font-size: 16px;
+  color: color-mix(in srgb, var(--color3) 50%, transparent);
+  text-align: center;
+  line-height: 1.7;
+}
+@media (min-width: 768px) {
+  #services .services-container .content .header .description {
+    text-align: right;
+  }
+}
+
+/*# sourceMappingURL=services_backup.css.map */
